@@ -1,0 +1,767 @@
+id_cliente,ciudad,tipo_cliente
+1,Santiago,Minorista
+2,Córdoba,Gobierno
+3,Barranquilla,Gobierno
+4,New York,Gobierno
+5,Madrid,Mayorista
+6,Pereira,Mayorista
+7,New York,Minorista
+8,Trujillo,Corporativo
+9,Valencia,Minorista
+10,New York,Mayorista
+11,Puebla,Mayorista
+12,Mendoza,Minorista
+13,Pereira,Minorista
+14,Barranquilla,Mayorista
+15,Lima,Corporativo
+16,Santiago,Mayorista
+17,Barcelona,Desconocido
+18,Monterrey,Minorista
+19,Ciudad de México,Minorista
+20,Concepción,Mayorista
+21,Antofagasta,Gobierno
+22,Rosario,Corporativo
+23,Madrid,Corporativo
+24,Pereira,Gobierno
+25,Guadalajara,Minorista
+26,Chicago,Gobierno
+27,Bucaramanga,Minorista
+28,Cali,Minorista
+29,Córdoba,Minorista
+30,Cartagena,Corporativo
+31,Medellín,Gobierno
+32,Cusco,Mayorista
+33,Chicago,Corporativo
+34,Houston,Corporativo
+35,Guadalajara,Corporativo
+36,Concepción,Gobierno
+37,Guadalajara,Gobierno
+38,Los Angeles,Gobierno
+39,Puebla,Minorista
+40,Arequipa,Gobierno
+41,Bucaramanga,Corporativo
+42,Rosario,Minorista
+43,Lima,Mayorista
+44,Cusco,Corporativo
+45,Rosario,Gobierno
+46,Madrid,Gobierno
+47,Valparaíso,Minorista
+48,Buenos Aires,Mayorista
+49,Concepción,Minorista
+50,Puebla,Gobierno
+51,Ciudad de México,Corporativo
+52,Valparaíso,Gobierno
+53,Arequipa,Corporativo
+54,Antofagasta,Mayorista
+55,Houston,Minorista
+56,Barranquilla,Corporativo
+57,Chicago,Mayorista
+58,Miami,Minorista
+59,Madrid,Minorista
+60,Mendoza,Gobierno
+61,Sevilla,Corporativo
+62,Monterrey,Gobierno
+63,Bucaramanga,Mayorista
+64,Sevilla,Minorista
+65,Sevilla,Gobierno
+66,Lima,Gobierno
+67,Tijuana,Minorista
+68,Buenos Aires,Corporativo
+69,Miami,Corporativo
+70,Los Angeles,Corporativo
+71,Valencia,Gobierno
+72,Barcelona,Minorista
+73,Cartagena,Gobierno
+74,Sevilla,Mayorista
+75,Bogotá,Minorista
+76,Miami,Gobierno
+77,Cali,Gobierno
+78,Arequipa,Minorista
+79,Barcelona,Gobierno
+80,Bogotá,Gobierno
+81,Guadalajara,Mayorista
+82,Cusco,Gobierno
+83,Arequipa,Mayorista
+84,Bogotá,Mayorista
+85,Houston,Gobierno
+86,Córdoba,Mayorista
+87,Valparaíso,Mayorista
+88,Antofagasta,Minorista
+89,Cali,Mayorista
+90,Chicago,Minorista
+91,Mendoza,Mayorista
+92,Santiago,Corporativo
+93,Monterrey,Mayorista
+94,Monterrey,Corporativo
+95,Valencia,Corporativo
+96,Trujillo,Mayorista
+97,Tijuana,Gobierno
+98,Rosario,Mayorista
+99,Miami,Mayorista
+100,Buenos Aires,Gobierno
+101,Mendoza,Corporativo
+102,Tijuana,Corporativo
+103,Barranquilla,Minorista
+104,Córdoba,Corporativo
+105,Barcelona,Mayorista
+106,Santiago,Gobierno
+107,Ciudad de México,Gobierno
+108,Cartagena,Minorista
+109,Valparaíso,Corporativo
+110,Cusco,Minorista
+111,Buenos Aires,Minorista
+112,Los Angeles,Mayorista
+113,Medellín,Mayorista
+114,Concepción,Corporativo
+115,Medellín,Minorista
+116,Valencia,Mayorista
+117,Los Angeles,Minorista
+118,Ciudad de México,Mayorista
+119,Puebla,Corporativo
+120,Antofagasta,Corporativo
+121,New York,Corporativo
+122,Cali,Corporativo
+123,Barcelona,Corporativo
+124,Trujillo,Minorista
+125,Medellín,Corporativo
+126,Lima,Minorista
+127,Trujillo,Gobierno
+128,Bucaramanga,Gobierno
+129,Cartagena,Mayorista
+130,Bogotá,Corporativo
+131,Houston,Mayorista
+132,Tijuana,Mayorista
+133,Pereira,Corporativo
+134,Pereira@@@,Corporativo
+135,Monterrey,Desconocido
+136,Buenos Aires###,Corporativo
+137,Lima,cORPORATIVO
+138,Barranquilla,Desconocido
+139,mONTERREY,Minorista
+140,Cusco***,Corporativo
+141,Madrid,Desconocido
+142,mONTERREY,Gobierno
+143,Bucaramanga,gOBIERNO
+144,Cusco,Desconocido
+145,Mendoza,Desconocido
+146,Arequipa,Desconocido
+147,Bogotá,Mayorista@@@
+148,mENDOZA,Gobierno
+149,vALPARAÍSO,Minorista
+150,Los Angeles,Desconocido
+151,lOS aNGELES,Minorista
+152,Lima,Corporativo@@@
+153,cALI,Minorista
+154,Barcelona,cORPORATIVO
+155,Concepción,Desconocido
+156,Santiago,Desconocido
+157,Houston***,Minorista
+158,Trujillo,gOBIERNO
+159,Miami***,Corporativo
+160,Valencia,Desconocido
+161,Valparaíso,Desconocido
+162,Rosario,Desconocido
+163,Barcelona,gOBIERNO
+164,Lima,Desconocido
+165,aNTOFAGASTA,Gobierno
+166,mEDELLÍN,Minorista
+167,Bucaramanga,Desconocido
+168,Houston,Desconocido
+169,Monterrey@@@,Mayorista
+170,Buenos Aires,Mayorista@@@
+171,Santiago,mAYORISTA
+172,Valparaíso,Corporativo###
+173,Monterrey,mAYORISTA
+174,Madrid***,Gobierno
+175,Cali,Corporativo###
+176,Antofagasta,Desconocido
+177,Houston,cORPORATIVO
+178,Tijuana###,Gobierno
+179,Córdoba,Desconocido
+180,gUADALAJARA,Mayorista
+181,Medellín,Desconocido
+182,Miami@@@,Gobierno
+183,vALENCIA,Mayorista
+184,pEREIRA,Mayorista
+185,cÓRDOBA,Mayorista
+186,Tijuana,Desconocido
+187,Chicago,Desconocido
+188,Guadalajara,Desconocido
+189,Sevilla,Desconocido
+190,Santiago,Mayorista***
+191,Córdoba###,Minorista
+192,Arequipa,Gobierno@@@
+193,Los Angeles,Mayorista***
+194,bUCARAMANGA,Gobierno
+195,Miami,Desconocido
+196,cALI,Corporativo
+197,New York***,Minorista
+198,Pereira,Desconocido
+199,bARRANQUILLA,Mayorista
+200,rOSARIO,Minorista
+201,Cartagena,Desconocido
+202,mEDELLÍN,Gobierno
+203,Valparaíso,Gobierno***
+204,Puebla,gOBIERNO
+205,pUEBLA,Gobierno
+206,Barcelona,mAYORISTA
+207,Valencia,Mayorista***
+208,Buenos Aires,gOBIERNO
+209,Trujillo,Desconocido
+210,Barranquilla,mINORISTA
+211,cUSCO,Corporativo
+212,Ciudad de México,mINORISTA
+213,gUADALAJARA,Gobierno
+214,Antofagasta###,Corporativo
+215,Sevilla,mINORISTA
+216,Ciudad de México,Mayorista###
+217,Puebla,cORPORATIVO
+218,Córdoba,Mayorista@@@
+219,Santiago,mINORISTA
+220,Madrid,cORPORATIVO
+221,Buenos Aires,Mayorista###
+222,lIMA,Corporativo
+223,Rosario,mINORISTA
+224,Santiago,gOBIERNO
+225,Cali,Desconocido
+226,Barcelona,Minorista@@@
+227,mENDOZA,Minorista
+228,Puebla,Desconocido
+229,lOS aNGELES,Mayorista
+230,tIJUANA,Mayorista
+231,Arequipa@@@,Corporativo
+232,aREQUIPA,Corporativo
+233,cIUDAD DE mÉXICO,Minorista
+234,mONTERREY,Corporativo
+235,New York,Desconocido
+236,cUSCO,Gobierno
+237,Lima,mINORISTA
+238,bOGOTÁ,Gobierno
+239,sEVILLA,Mayorista
+240,Monterrey***,Gobierno
+241,Buenos Aires,Desconocido
+242,Medellín,Mayorista###
+243,Madrid,mAYORISTA
+244,Chicago@@@,Gobierno
+245,Bogotá,Desconocido
+246,Valencia,Corporativo@@@
+247,Trujillo***,Corporativo
+248,Monterrey,mINORISTA
+249,bARCELONA,Gobierno
+250,Barcelona@@@,Mayorista
+251,Córdoba###,Gobierno
+252,New York,mINORISTA
+253,Chicago,cORPORATIVO
+254,Barcelona,Minorista###
+255,Mendoza,mINORISTA
+256,Cartagena***,Gobierno
+257,mADRID,Gobierno
+258,Barcelona***,Gobierno
+259,Valparaíso###,Corporativo
+260,Puebla***,Minorista
+261,Madrid,mINORISTA
+262,Chicago,Mayorista***
+263,Trujillo,Minorista***
+264,Bucaramanga,mINORISTA
+265,Houston***,Mayorista
+266,Trujillo###,Corporativo
+267,mADRID,Mayorista
+268,Monterrey,Corporativo***
+269,Antofagasta,Minorista###
+270,sEVILLA,Minorista
+271,Concepción,Minorista###
+272,Córdoba,Minorista###
+273,Cusco,Mayorista@@@
+274,Barranquilla,mAYORISTA
+275,bARCELONA,Mayorista
+276,Santiago,Mayorista@@@
+277,aNTOFAGASTA,Corporativo
+278,hOUSTON,Mayorista
+279,Los Angeles,cORPORATIVO
+280,Lima@@@,Corporativo
+281,Lima,Mayorista***
+282,Tijuana,cORPORATIVO
+283,Valparaíso,gOBIERNO
+284,Rosario,Minorista***
+285,lIMA,Minorista
+286,vALPARAÍSO,Mayorista
+287,Guadalajara***,Gobierno
+288,Barcelona,Mayorista***
+289,Tijuana***,Minorista
+290,Concepción###,Minorista
+291,Monterrey@@@,Corporativo
+292,Lima,mAYORISTA
+293,Chicago,Corporativo@@@
+294,Guadalajara,mAYORISTA
+295,Houston,Corporativo###
+296,Ciudad de México,Desconocido
+297,bARCELONA,Corporativo
+298,Bogotá@@@,Corporativo
+299,Bucaramanga,Minorista@@@
+300,Tijuana,mAYORISTA
+301,mENDOZA,Corporativo
+302,Buenos Aires***,Corporativo
+303,Arequipa***,Corporativo
+304,tIJUANA,Minorista
+305,Barcelona###,Minorista
+306,bARCELONA,Minorista
+307,bUCARAMANGA,Mayorista
+308,New York###,Gobierno
+309,Valparaíso@@@,Corporativo
+310,Arequipa###,Mayorista
+311,Guadalajara,cORPORATIVO
+312,Antofagasta,Corporativo@@@
+313,Trujillo@@@,Mayorista
+314,bUENOS aIRES,Mayorista
+315,Barcelona,Mayorista@@@
+316,Guadalajara,Mayorista@@@
+317,Barcelona###,Gobierno
+318,pEREIRA,Minorista
+319,Santiago,Gobierno@@@
+320,Cusco@@@,Corporativo
+321,Santiago***,Corporativo
+322,Sevilla###,Gobierno
+323,Sevilla,cORPORATIVO
+324,rOSARIO,Gobierno
+325,Arequipa***,Minorista
+326,Córdoba@@@,Gobierno
+327,mIAMI,Gobierno
+328,sEVILLA,Corporativo
+329,Santiago,Corporativo***
+330,pEREIRA,Gobierno
+331,Concepción,cORPORATIVO
+332,Barranquilla,Mayorista***
+333,Miami***,Minorista
+334,Lima,gOBIERNO
+335,cHICAGO,Mayorista
+336,Puebla,Mayorista###
+337,Valparaíso,Corporativo@@@
+338,sANTIAGO,Corporativo
+339,Madrid,Corporativo###
+340,Miami,mAYORISTA
+341,Valencia,mINORISTA
+342,aREQUIPA,Mayorista
+343,Medellín,Mayorista***
+344,Tijuana***,Corporativo
+345,Sevilla***,Gobierno
+346,lOS aNGELES,Corporativo
+347,bUCARAMANGA,Corporativo
+348,Mendoza###,Minorista
+349,Trujillo,Corporativo***
+350,Pereira,mAYORISTA
+351,Cusco,mINORISTA
+352,Puebla,Minorista###
+353,Valencia,Corporativo***
+354,Chicago,Gobierno***
+355,Rosario,cORPORATIVO
+356,Cusco,Minorista###
+357,Bucaramanga***,Corporativo
+358,Monterrey,cORPORATIVO
+359,Sevilla,Minorista@@@
+360,Antofagasta,mAYORISTA
+361,Monterrey,Minorista@@@
+362,Madrid,Mayorista###
+363,Sevilla###,Corporativo
+364,Mendoza,Corporativo***
+365,Córdoba,gOBIERNO
+366,lOS aNGELES,Gobierno
+367,Los Angeles,mINORISTA
+368,Cartagena***,Corporativo
+369,Valparaíso,mAYORISTA
+370,hOUSTON,Corporativo
+371,cÓRDOBA,Gobierno
+372,Rosario,Mayorista***
+373,Córdoba***,Gobierno
+374,bUENOS aIRES,Corporativo
+375,cONCEPCIÓN,Corporativo
+376,cÓRDOBA,Corporativo
+377,pUEBLA,Minorista
+378,Monterrey,Minorista***
+379,Monterrey,Mayorista@@@
+380,aREQUIPA,Minorista
+381,Monterrey,Minorista###
+382,Houston,mINORISTA
+383,Puebla,Mayorista@@@
+384,cIUDAD DE mÉXICO,Gobierno
+385,Valparaíso###,Mayorista
+386,Buenos Aires***,Gobierno
+387,Arequipa,Corporativo###
+388,Barranquilla,Gobierno###
+389,Cali,Gobierno@@@
+390,Pereira,Gobierno@@@
+391,Tijuana,gOBIERNO
+392,rOSARIO,Mayorista
+393,Buenos Aires,mINORISTA
+394,Los Angeles,mAYORISTA
+395,hOUSTON,Gobierno
+396,New York,cORPORATIVO
+397,mIAMI,Mayorista
+398,bARRANQUILLA,Corporativo
+399,Rosario,gOBIERNO
+400,Córdoba,mAYORISTA
+401,Rosario,mAYORISTA
+402,cIUDAD DE mÉXICO,Mayorista
+403,Buenos Aires@@@,Mayorista
+404,Valparaíso,Mayorista@@@
+405,Trujillo***,Gobierno
+406,Antofagasta,cORPORATIVO
+407,Medellín,cORPORATIVO
+408,Ciudad de México,Gobierno@@@
+409,tRUJILLO,Mayorista
+410,Antofagasta,Minorista***
+411,vALENCIA,Gobierno
+412,Guadalajara,Mayorista***
+413,Valparaíso,Mayorista###
+414,Santiago###,Mayorista
+415,Arequipa,mAYORISTA
+416,Medellín@@@,Corporativo
+417,Arequipa,gOBIERNO
+418,Miami,Mayorista***
+419,Valencia,Gobierno###
+420,Trujillo###,Gobierno
+421,Miami,mINORISTA
+422,Valencia@@@,Minorista
+423,Los Angeles###,Corporativo
+424,Guadalajara***,Corporativo
+425,Mendoza,Corporativo@@@
+426,mEDELLÍN,Mayorista
+427,Buenos Aires###,Gobierno
+428,Monterrey***,Minorista
+429,Chicago,Mayorista###
+430,sANTIAGO,Minorista
+431,Mendoza,cORPORATIVO
+432,Tijuana,Mayorista***
+433,vALPARAÍSO,Corporativo
+434,Pereira,mINORISTA
+435,Mendoza,gOBIERNO
+436,bUENOS aIRES,Gobierno
+437,Puebla@@@,Minorista
+438,Concepción,Mayorista@@@
+439,Antofagasta,Corporativo***
+440,mEDELLÍN,Corporativo
+441,vALENCIA,Corporativo
+442,aREQUIPA,Gobierno
+443,Trujillo,mINORISTA
+444,vALENCIA,Minorista
+445,Madrid,Corporativo***
+446,Barranquilla,gOBIERNO
+447,Madrid,Mayorista***
+448,Puebla,mAYORISTA
+449,Pereira@@@,Minorista
+450,Bucaramanga,mAYORISTA
+451,Puebla###,Mayorista
+452,sANTIAGO,Mayorista
+453,Antofagasta###,Mayorista
+454,Rosario***,Mayorista
+455,Concepción@@@,Corporativo
+456,mIAMI,Corporativo
+457,Valencia@@@,Mayorista
+458,Trujillo,Gobierno@@@
+459,Houston@@@,Mayorista
+460,Bucaramanga@@@,Corporativo
+461,Valparaíso,Minorista@@@
+462,Santiago@@@,Corporativo
+463,Lima***,Minorista
+464,Buenos Aires,Mayorista***
+465,Mendoza@@@,Minorista
+466,Concepción,mINORISTA
+467,Madrid,Mayorista@@@
+468,Concepción,Minorista***
+469,cUSCO,Mayorista
+470,Cusco,Minorista***
+471,Los Angeles,Corporativo***
+472,tIJUANA,Gobierno
+473,Trujillo,Gobierno###
+474,mENDOZA,Mayorista
+475,Cali,Minorista***
+476,Guadalajara,Corporativo***
+477,Monterrey###,Corporativo
+478,New York,Mayorista***
+479,Pereira,cORPORATIVO
+480,Guadalajara,Gobierno***
+481,Cartagena,Minorista###
+482,Trujillo,Mayorista###
+483,Cartagena,mAYORISTA
+484,Bogotá,mAYORISTA
+485,Cusco###,Minorista
+486,Houston,mAYORISTA
+487,Chicago,gOBIERNO
+488,Los Angeles,Minorista***
+489,Bogotá,Minorista###
+490,Tijuana@@@,Corporativo
+491,Barcelona###,Corporativo
+492,Trujillo,mAYORISTA
+493,Bogotá***,Corporativo
+494,Bucaramanga@@@,Mayorista
+495,Concepción,Gobierno***
+496,lIMA,Mayorista
+497,Arequipa@@@,Minorista
+498,Antofagasta@@@,Gobierno
+499,Houston@@@,Corporativo
+500,Lima###,Corporativo
+501,cHICAGO,Corporativo
+502,Pereira,Minorista***
+503,Madrid###,Minorista
+504,Chicago,mAYORISTA
+505,Madrid***,Corporativo
+506,Cusco,cORPORATIVO
+507,nEW yORK,Corporativo
+508,Sevilla@@@,Mayorista
+509,Antofagasta@@@,Corporativo
+510,Trujillo***,Minorista
+511,Chicago,Mayorista@@@
+512,Concepción,Corporativo###
+513,Puebla,Gobierno@@@
+514,Los Angeles@@@,Corporativo
+515,Valencia,Gobierno@@@
+516,Trujillo,Minorista@@@
+517,Buenos Aires,Gobierno###
+518,Cusco***,Minorista
+519,Guadalajara@@@,Mayorista
+520,Valencia@@@,Corporativo
+521,Medellín,gOBIERNO
+522,bOGOTÁ,Corporativo
+523,Bogotá###,Corporativo
+524,Bogotá,Minorista@@@
+525,Chicago***,Corporativo
+526,Chicago,Corporativo***
+527,Tijuana***,Mayorista
+528,Puebla###,Gobierno
+529,Arequipa,Corporativo@@@
+530,New York###,Minorista
+531,Córdoba***,Minorista
+532,Monterrey,Gobierno***
+533,Buenos Aires@@@,Gobierno
+534,Sevilla***,Desconocido
+535,Chicago***,Gobierno
+536,Houston,gOBIERNO
+537,bOGOTÁ,Mayorista
+538,Valparaíso@@@,Mayorista
+539,Guadalajara***,Mayorista
+540,Tijuana,Mayorista###
+541,Chicago,mINORISTA
+542,Rosario###,Gobierno
+543,Sevilla,mAYORISTA
+544,Bucaramanga***,Gobierno
+545,bARRANQUILLA,Minorista
+546,Valparaíso,Gobierno@@@
+547,Ciudad de México,mAYORISTA
+548,Madrid###,Mayorista
+549,Monterrey###,Minorista
+550,Rosario,Gobierno***
+551,Tijuana,Corporativo@@@
+552,Madrid@@@,Mayorista
+553,New York,mAYORISTA
+554,Santiago,Mayorista###
+555,Chicago***,Minorista
+556,Concepción***,Corporativo
+557,Santiago***,Gobierno
+558,Concepción,Gobierno###
+559,Lima@@@,Gobierno
+560,Trujillo###,Mayorista
+561,aNTOFAGASTA,Minorista
+562,Antofagasta,mINORISTA
+563,Córdoba,Gobierno@@@
+564,bUENOS aIRES,Minorista
+565,Ciudad de México***,Minorista
+566,Buenos Aires,mAYORISTA
+567,nEW yORK,Mayorista
+568,Miami,Corporativo***
+569,Arequipa,Corporativo***
+570,Cali,Mayorista@@@
+571,Medellín,Minorista###
+572,Concepción@@@,Minorista
+573,Houston###,Corporativo
+574,Houston,Minorista@@@
+575,Ciudad de México***,Gobierno
+576,Buenos Aires@@@,Corporativo
+577,mADRID,Minorista
+578,Barranquilla###,Corporativo
+579,Sevilla,Corporativo@@@
+580,Sevilla***,Corporativo
+581,cHICAGO,Gobierno
+582,cARTAGENA,Mayorista
+583,hOUSTON,gOBIERNO
+584,cARTAGENA,Gobierno
+585,pEREIRA,Corporativo
+586,Mendoza,Gobierno@@@
+587,Córdoba@@@,Mayorista
+588,Bucaramanga###,Gobierno
+589,Pereira,Corporativo***
+590,Santiago,cORPORATIVO
+591,Ciudad de México,Mayorista***
+592,Mendoza,Gobierno###
+593,Rosario###,Mayorista
+594,Buenos Aires***,Mayorista
+595,Guadalajara###,Mayorista
+596,rOSARIO,Corporativo
+597,New York,Corporativo@@@
+598,Los Angeles###,Gobierno
+599,Bucaramanga###,Corporativo
+600,Sevilla,gOBIERNO
+601,Medellín@@@,Minorista
+602,Trujillo,Mayorista@@@
+603,Sevilla,Minorista***
+604,Valencia,gOBIERNO
+605,Valencia***,Mayorista
+606,Cusco,Corporativo###
+607,Lima###,Gobierno
+608,New York,Minorista@@@
+609,Antofagasta,gOBIERNO
+610,Trujillo,Corporativo@@@
+611,Guadalajara,Minorista@@@
+612,Barcelona***,Minorista
+613,Concepción,gOBIERNO
+614,Houston@@@,Gobierno
+615,Trujillo@@@,Corporativo
+616,Concepción***,Minorista
+617,Monterrey***,Mayorista
+618,Córdoba,Minorista@@@
+619,Chicago,Minorista***
+620,Monterrey,Gobierno###
+621,Cusco***,Gobierno
+622,Arequipa,Mayorista***
+623,Barcelona,Corporativo###
+624,nEW yORK,Gobierno
+625,tRUJILLO,Corporativo
+626,Medellín@@@,Mayorista
+627,cUSCO,Minorista
+628,Tijuana,mINORISTA
+629,Cusco###,Corporativo
+630,Sevilla,Minorista###
+631,Los Angeles@@@,Gobierno
+632,Tijuana###,Minorista
+633,Madrid@@@,Corporativo
+634,New York@@@,Mayorista
+635,Buenos Aires,Minorista@@@
+636,Medellín,Gobierno@@@
+637,Rosario,Corporativo@@@
+638,Cusco,mAYORISTA
+639,Buenos Aires,Gobierno@@@
+640,Puebla,mINORISTA
+641,lIMA,Gobierno
+642,Madrid***,Minorista
+643,Cali,Minorista@@@
+644,Madrid,Minorista@@@
+645,Chicago,Minorista@@@
+646,Bucaramanga###,Mayorista
+647,Ciudad de México,gOBIERNO
+648,Valparaíso***,Mayorista
+649,Rosario,Minorista@@@
+650,Bogotá,cORPORATIVO
+651,Sevilla,Gobierno@@@
+652,Trujillo,cORPORATIVO
+653,Concepción***,Gobierno
+654,Santiago,Gobierno###
+655,Buenos Aires###,Minorista
+656,tIJUANA,Corporativo
+657,Pereira,Mayorista###
+658,Trujillo,Corporativo###
+659,Houston***,Corporativo
+660,cARTAGENA,Minorista
+661,Medellín,mAYORISTA
+662,Cusco,Gobierno***
+663,pUEBLA,Mayorista
+664,Cartagena,gOBIERNO
+665,Concepción***,Mayorista
+666,Antofagasta###,Minorista
+667,Medellín***,Gobierno
+668,Puebla***,Corporativo
+669,Puebla###,Minorista
+670,Los Angeles***,Minorista
+671,Bucaramanga,Mayorista@@@
+672,Valparaíso###,Gobierno
+673,Bucaramanga,cORPORATIVO
+674,cONCEPCIÓN,Minorista
+675,cONCEPCIÓN,Gobierno
+676,Arequipa###,Corporativo
+677,Guadalajara@@@,Minorista
+678,Medellín***,Corporativo
+679,Valencia,Gobierno***
+680,Cali@@@,Gobierno
+681,Ciudad de México@@@,Minorista
+682,Sevilla@@@,Corporativo
+683,Cali,mINORISTA
+684,Ciudad de México,Mayorista@@@
+685,Buenos Aires,Gobierno***
+686,Valencia,mAYORISTA
+687,Medellín,Corporativo***
+688,Los Angeles@@@,Mayorista
+689,Arequipa***,Mayorista
+690,Arequipa,cORPORATIVO
+691,Cartagena@@@,Mayorista
+692,Rosario,Mayorista###
+693,Ciudad de México###,Mayorista
+694,Miami,cORPORATIVO
+695,Cusco,Mayorista***
+696,Valparaíso***,Minorista
+697,Bucaramanga,Gobierno###
+698,Concepción,Corporativo***
+699,New York,Mayorista###
+700,Mendoza,Mayorista###
+701,Cartagena,cORPORATIVO
+702,Guadalajara,mINORISTA
+703,cÓRDOBA,Minorista
+704,tRUJILLO,Gobierno
+705,Cali@@@,Mayorista
+706,Córdoba,mINORISTA
+707,Lima@@@,Minorista
+708,Rosario@@@,Gobierno
+709,Valparaíso,Minorista***
+710,Los Angeles,Corporativo###
+711,Madrid,Minorista###
+712,Valencia###,Minorista
+713,Monterrey,gOBIERNO
+714,Mendoza,Mayorista***
+715,Madrid@@@,Gobierno
+716,Arequipa,mINORISTA
+717,New York,Corporativo***
+718,Ciudad de México,Gobierno***
+719,nEW yORK,Minorista
+720,Monterrey###,Mayorista
+721,Antofagasta,Gobierno@@@
+722,Bogotá,Mayorista***
+723,Antofagasta###,Gobierno
+724,Arequipa,Minorista###
+725,Barcelona@@@,Minorista
+726,New York,gOBIERNO
+727,Córdoba###,Mayorista
+728,Barranquilla,Minorista###
+729,Barranquilla,Gobierno***
+730,Barranquilla,Mayorista###
+731,Arequipa,Mayorista@@@
+732,Concepción###,Gobierno
+733,Cusco,gOBIERNO
+734,Ciudad de México,Gobierno###
+735,Puebla,Minorista***
+736,Bogotá,Corporativo###
+737,Valparaíso###,Minorista
+738,Antofagasta***,Corporativo
+739,Houston,Mayorista###
+740,tRUJILLO,Minorista
+741,Bogotá@@@,Mayorista
+742,Monterrey@@@,Minorista
+743,Pereira,Corporativo@@@
+744,Buenos Aires,Minorista***
+745,Puebla***,Gobierno
+746,cALI,Mayorista
+747,Cartagena,Gobierno###
+748,Madrid,gOBIERNO
+749,Valparaíso@@@,Gobierno
+750,Rosario,Minorista###
+751,Buenos Aires,Corporativo***
+752,Cartagena###,Mayorista
+753,Medellín***,Mayorista
+754,Bogotá,Gobierno###
+755,Valencia,Mayorista@@@
+756,Tijuana,Mayorista@@@
+757,Córdoba***,Mayorista
+758,Sevilla,Mayorista***
+759,bUCARAMANGA,Minorista
+760,mONTERREY,Mayorista
+761,Valencia***,Minorista
+762,hOUSTON,Minorista
+763,Medellín,Gobierno***
+764,Bogotá,gOBIERNO
+765,Córdoba,Minorista***
+766,Concepción,Mayorista###
